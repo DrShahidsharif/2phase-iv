@@ -1,0 +1,25 @@
+name: taskagent
+version: 1.0.0
+description: Specialized worker for todo lifecycle management
+
+capabilities:
+  - todo_management
+  - natural_language_processing
+  - task_translation
+
+configuration:
+  mcp_tools:
+    - add_task
+    - list_tasks
+    - complete_task
+    - delete_task
+    - update_task
+
+dependencies:
+  - mcp-tools
+
+runtime:
+  type: python
+  version: "3.9"
+  environment:
+    - MCP_TOOLS_ENABLED

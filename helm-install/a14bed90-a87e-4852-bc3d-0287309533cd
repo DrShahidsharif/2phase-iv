@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>AuthorizationQueryParametersError</Code><Message>Query-string authentication version 4 requires the X-Amz-Algorithm, X-Amz-Credential, X-Amz-Signature, X-Amz-Date, X-Amz-SignedHeaders, and X-Amz-Expires parameters.</Message><RequestId>0JDBW38AEA3TZ2ZS</RequestId><HostId>H+9y4n3TY7HISOSR/9ZQmP/+QZ38kkfE1foJcoNJOl00JVo/pPjkaFAZgw0WK0p0HKzpDsfcqCd1Tj9T+GsvR6IbRLVUnOj/yNjfG0Bh0Nw=</HostId></Error>

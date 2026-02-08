@@ -1,0 +1,26 @@
+name: orchestrator
+version: 1.0.0
+description: Orchestrator agent that fetches conversation history from Neon DB, maintains statelessness, and routes tasks to TaskAgent
+
+capabilities:
+  - conversation_history_fetching
+  - task_routing
+  - state_management
+
+configuration:
+  database:
+    connection_string: "${NEON_DB_URL}"
+    table: conversations
+  task_agent_endpoint: "${TASK_AGENT_ENDPOINT}"
+  max_conversation_history: 50
+
+dependencies:
+  - neon-serverless-postgres
+  - task-agent
+
+runtime:
+  type: python
+  version: "3.9"
+  environment:
+    - NEON_DB_URL
+    - TASK_AGENT_ENDPOINT

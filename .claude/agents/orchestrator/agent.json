@@ -1,0 +1,49 @@
+{
+  "name": "orchestrator",
+  "version": "1.0.0",
+  "description": "Orchestrator agent that fetches conversation history from Neon DB, maintains statelessness, and routes tasks to TaskAgent",
+  "author": "Claude Code",
+  "license": "MIT",
+  "main": "orchestrator.py",
+  "type": "python",
+  "entryPoint": "OrchestratorAgent",
+  "capabilities": [
+    "conversation_history_fetching",
+    "task_routing",
+    "state_management"
+  ],
+  "dependencies": {
+    "python": ">=3.9",
+    "packages": [
+      "psycopg[binary]>=3.1.0",
+      "python-dotenv>=1.0.0"
+    ]
+  },
+  "environment": {
+    "required": [
+      "NEON_DB_URL",
+      "TASK_AGENT_ENDPOINT"
+    ],
+    "optional": [
+      "MAX_CONVERSATION_HISTORY"
+    ]
+  },
+  "api": {
+    "methods": [
+      "fetch_conversation_history",
+      "route_task_to_agent",
+      "process_request"
+    ]
+  },
+  "database": {
+    "type": "neon-postgresql",
+    "tables": [
+      "conversations"
+    ]
+  },
+  "routing": {
+    "target_agents": [
+      "task-agent"
+    ]
+  }
+}

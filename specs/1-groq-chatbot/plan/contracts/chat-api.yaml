@@ -1,0 +1,77 @@
+openapi: 3.0.0
+info:
+  title: AI Chat API
+  description: API for AI-powered chat interactions
+  version: 1.0.0
+paths:
+  /api/{user_id}/chat:
+    post:
+      summary: Chat with AI assistant
+      description: Send a message to the AI assistant and get a response
+      parameters:
+        - name: user_id
+          in: path
+          required: true
+          description: The ID of the user sending the message
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChatRequest'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChatResponse'
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden - User ID mismatch
+        '500':
+          description: Internal server error
+      security:
+        - BearerAuth: []
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    ChatRequest:
+      type: object
+      properties:
+        conversation_id:
+          type: string
+          description: Unique identifier for the conversation
+          nullable: true
+        message:
+          type: string
+          description: The user's message
+        user_id:
+          type: string
+          description: The ID of the user sending the message
+      required:
+        - message
+        - user_id
+    ChatResponse:
+      type: object
+      properties:
+        conversation_id:
+          type: string
+          description: Unique identifier for the conversation
+        response:
+          type: string
+          description: The AI's response
+        timestamp:
+          type: string
+          format: date-time
+          description: Timestamp of the response
+      required:
+        - conversation_id
+        - response
+        - timestamp

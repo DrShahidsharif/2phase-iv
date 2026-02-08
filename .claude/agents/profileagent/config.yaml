@@ -1,0 +1,23 @@
+name: profileagent
+version: 1.0.0
+description: Identity and User Information specialist agent
+
+capabilities:
+  - user_identity_management
+  - profile_information_retrieval
+  - authentication_context_access
+
+configuration:
+  authentication:
+    context_required: true
+    provider: "better-auth"
+    session_validation: true
+
+dependencies:
+  - better-auth-context
+
+runtime:
+  type: python
+  version: "3.9"
+  environment:
+    - AUTH_CONTEXT_AVAILABLE

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./node_modules/.bin/next dev)",
+      "Bash(powershell Remove-Item tmpclaude-*.cwd -ErrorAction SilentlyContinue)",
+      "Bash(curl -X POST http://localhost:8000/api/orchestrate -H \"Content-Type: application/json\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmNWY5MWE1NC0yNTU2LTRmYzQtYmE3Ni01YWU4NWMwYWU5ZDQiLCJleHAiOjE3NjkwNzIxNTF9.KW7UChl2qKMlpoe-oGmNbCFQPSGVhn1EztiWPScvbNk\" -d \"{\"\"message\"\":\"\"add test task\"\"}\")",
+      "Bash(curl -X POST http://localhost:8000/api/orchestrate -H \"Content-Type: application/json\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmNWY5MWE1NC0yNTU2LTRmYzQtYmE3Ni01YWU4NWMwYWU5ZDQiLCJleHAiOjE3NjkwNzIxNTF9.KW7UChl2qKMlpoe-oGmNbCFQPSGVhn1EztiWPScvbNk\" -d \"{\"\"message\"\":\"\"list my tasks\"\"}\")"
+    ]
+  }
+}

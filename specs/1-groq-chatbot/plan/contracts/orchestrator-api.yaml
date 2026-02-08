@@ -1,0 +1,95 @@
+openapi: 3.0.0
+info:
+  title: AI Orchestrator API
+  description: API for orchestrating AI responses with MCP tool integration
+  version: 1.0.0
+paths:
+  /api/{user_id}/orchestrate:
+    post:
+      summary: Orchestrate AI response
+      description: Process user message through orchestrator and execute appropriate tools
+      parameters:
+        - name: user_id
+          in: path
+          required: true
+          description: The ID of the user sending the message
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OrchestratorRequest'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OrchestratorResponse'
+        '401':
+          description: Unauthorized
+        '403':
+          description: Forbidden - User ID mismatch
+        '500':
+          description: Internal server error
+      security:
+        - BearerAuth: []
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    OrchestratorRequest:
+      type: object
+      properties:
+        conversation_id:
+          type: string
+          description: Unique identifier for the conversation
+          nullable: true
+        message:
+          type: string
+          description: The user's message
+        user_id:
+          type: string
+          description: The ID of the user sending the message
+      required:
+        - message
+        - user_id
+    ToolCall:
+      type: object
+      properties:
+        name:
+          type: string
+          description: Name of the tool to call
+        arguments:
+          type: object
+          description: Arguments for the tool call
+      required:
+        - name
+        - arguments
+    OrchestratorResponse:
+      type: object
+      properties:
+        conversation_id:
+          type: string
+          description: Unique identifier for the conversation
+        response:
+          type: string
+          description: The AI's response
+        tool_calls:
+          type: array
+          items:
+            $ref: '#/components/schemas/ToolCall'
+          nullable: true
+          description: List of tool calls executed
+        timestamp:
+          type: string
+          format: date-time
+          description: Timestamp of the response
+      required:
+        - conversation_id
+        - response
+        - timestamp

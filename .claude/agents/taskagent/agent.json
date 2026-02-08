@@ -1,0 +1,39 @@
+{
+  "name": "taskagent",
+  "version": "1.0.0",
+  "description": "Specialized worker for todo lifecycle management",
+  "author": "Claude Code",
+  "license": "MIT",
+  "main": "taskagent.py",
+  "type": "python",
+  "entryPoint": "TaskAgent",
+  "capabilities": [
+    "todo_management",
+    "natural_language_processing",
+    "task_translation"
+  ],
+  "mcp_tools": [
+    "add_task",
+    "list_tasks",
+    "complete_task",
+    "delete_task",
+    "update_task"
+  ],
+  "dependencies": {
+    "python": ">=3.9"
+  },
+  "environment": {
+    "required": [],
+    "optional": []
+  },
+  "api": {
+    "methods": [
+      "process_natural_language",
+      "add_task",
+      "list_tasks",
+      "complete_task",
+      "delete_task",
+      "update_task"
+    ]
+  }
+}

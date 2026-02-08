@@ -1,0 +1,56 @@
+# Dependencies
+node_modules
+
+# Build outputs
+.next
+dist
+out
+
+# Environment variables
+.env.local
+.env.*
+
+# Logs
+*.log
+server_output.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Development files
+.nyc_output
+coverage
+.nyc_output
+.coverage
+.pytest_cache
+.venv
+venv
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# Temporary files
+tmpclaude-*
+tmpclaude-*.*
+
+# Git
+.git
+.gitignore
+
+# Documentation
+docs/
+
+# Tests
+tests/
+
+# Local configuration
+*.local
+
+# Editor files
+*.swp
+*.swo
+*~

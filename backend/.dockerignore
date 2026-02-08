@@ -1,0 +1,88 @@
+# Dependencies
+node_modules
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+.venv
+venv
+env
+
+# Build outputs
+.build
+.sass-cache
+*.egg-info
+.eggs
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+server_output.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Development files
+.nyc_output
+coverage
+.coverage
+.pytest_cache
+test.db
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+
+# Temporary files
+tmpclaude-*
+tmpclaude-*.*
+
+# Git
+.git
+.gitignore
+
+# Documentation
+docs/
+
+# Tests
+tests/
+
+# Local development files
+*.local
+*.tmp
+*.bak
+
+# Python development files
+*.pyc
+*.pyo
+*.pyd
+__pycache__
+.Python
+*.so
+.spyderproject
+.spyproject
+.ropeproject
+
+# Coverage reports
+htmlcov/
+.coverage*
+.pytest_cache/
+
+# Database
+*.db
+*.db-journal
+
+# Backup files
+*.bak
+*.swp
+*~

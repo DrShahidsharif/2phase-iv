@@ -1,0 +1,17 @@
+AI Chatbot Integration (Phase-III) with Groq & Modern Glassmorphism UI
+
+Project Goal: > Create a high-performance, stateless AI Chatbot for my Full-Stack Todo App. Replace OpenAI with Groq API (Llama-3.3-70b-versatile) to provide a fast, free-tier experience for a student project.
+
+Target Audience: > Users looking for a seamless, interactive task management experience with a premium look.
+
+Success Criteria:
+
+Groq Integration: AI must use Groq's OpenAI-compatible SDK (base_url="https://api.groq.com/openai/v1") with the llama-3.3-70b-versatile model.
+
+Stateless Orchestrator: Every message must trigger a flow: Fetch History (Neon DB) -> Intent Detection -> MCP Tool Call -> Save & Respond.
+
+Premium UI: Implement a floating Glassmorphism Chat Icon (bottom-right) that opens a sleek, translucent chat window using Tailwind CSS and framer-motion.
+
+MCP Skills: Successful execution of add_task, list_tasks, delete_task, update_task, and complete_task via natural language.
+
+Frontend Requirements (User Attraction Focus):

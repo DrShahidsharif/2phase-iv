@@ -1,0 +1,35 @@
+{
+  "name": "profileagent",
+  "version": "1.0.0",
+  "description": "Identity and User Information specialist agent",
+  "author": "Claude Code",
+  "license": "MIT",
+  "main": "profileagent.py",
+  "type": "python",
+  "entryPoint": "ProfileAgent",
+  "capabilities": [
+    "user_identity_management",
+    "profile_information_retrieval",
+    "authentication_context_access"
+  ],
+  "dependencies": {
+    "python": ">=3.9"
+  },
+  "environment": {
+    "required": [],
+    "optional": []
+  },
+  "api": {
+    "methods": [
+      "get_user_profile",
+      "handle_identity_query",
+      "set_auth_context",
+      "is_authenticated"
+    ]
+  },
+  "authentication": {
+    "required": true,
+    "provider": "better-auth",
+    "context_access": true
+  }
+}

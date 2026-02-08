@@ -1,0 +1,2 @@
+# No specific external dependencies required beyond Python standard library
+# The agent uses built-in modules: os, typing, logging

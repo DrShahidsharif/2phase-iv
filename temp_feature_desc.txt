@@ -1,0 +1,23 @@
+User Dashboard & Task Management UI
+
+Target audience: End users
+Focus: Delivering a high-quality, interactive task management experience.
+
+Success criteria:
+- Dashboard Layout: Sidebar with user profile info and main content area for tasks.
+- Task List Component:
+    - Vertical list of task cards/items.
+    - Checkbox to toggle completion status.
+    - Delete button with a confirmation "mini-popover" or simple click action.
+- Add Task Form: A fixed "Quick Add" input at the top or bottom of the list.
+- Empty State: A clean "No tasks yet" view with a clear Call-to-Action.
+
+Constraints:
+- Integration: Use the `api-client.js` from Spec 2 to handle all authenticated fetches.
+- Navigation: Use Next.js `<Link>` for any sub-navigation to maintain SPA feel.
+- Performance: Use `loading.tsx` for initial dashboard data fetching state.
+
+Not building:
+- User profile editing page.
+- Task categories/folders.
+- Search/Filter functionality (sticking to Basic Level requirements).
